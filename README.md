@@ -1,10 +1,10 @@
-# lfsr_design_code
+# LFSR code generator: 16 × 2000-bit binary codes
 
-Generates binary {0,1} gating codes for coded SPAD LiDAR pooling from a single
+Generates binary {0,1} gating codes for coded SPAD LiDAR design from a single
 Galois LFSR, for any LFSR polynomial (feedback XOR placement) and starting seed.
 By default it produces 16 distinct codes of 2,000 bits each. Use it to try
-different LFSR setups and to create the expected codes for comparison with a
-SPICE/Cadence simulation of the circuit.
+different LFSR setups and to create the expected codes. (for comparison with a
+SPICE/Cadence simulation of the circuit).
 
 ## Hardware being modelled
 
