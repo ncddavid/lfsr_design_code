@@ -212,7 +212,7 @@ def exact_select(cands, nchan, min_gap, P):
     return best[1] if best else None
 
 
-# --------------------------- generation-------------------------------------
+# --------------------------- generation--------------------------------------
 def generate(n, middle, seed, nbits, taps_list):
     # Simulate the circuit from the seed: each cycle, read every code's taps from
     # the current state (one bit per code), then clock the LFSR once.
