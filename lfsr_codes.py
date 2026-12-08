@@ -14,10 +14,10 @@ Galois convention (same as the hardware): for P(x) = x^n + ... + x^k + ... + 1,
 Bit t of every code comes from the LFSR state after t clock edges (bit 0 = seed).
 
 Examples
-  python3 lfsr_codes_v2.py                                   # asks for settings
-  python3 lfsr_codes_v2.py --poly 16,14,13,11 --seed 0x0001  # original design
-  python3 lfsr_codes_v2.py --poly 16,15,13,4 --seed 0xACE1 --out codes_b.txt
-  python3 lfsr_codes_v2.py --find-polys 16                   # list valid polynomials
+  python3 lfsr_codes.py                                    # asks for settings
+  python3 lfsr_codes.py --poly 16,14,13,11 --seed 0x0001   # original design
+  python3 lfsr_codes.py --poly 16,15,13,4 --seed 0xACE1 --out codes_b.txt
+  python3 lfsr_codes.py --find-polys 16                    # list valid polynomials
 
 --poly accepts "16,14,13,11", "16 14 13 11 0" or "x^16+x^14+x^13+x^11+1".
 Outputs: <out> (one line per code: "CODEk <bits>") and <out stem>_info.txt

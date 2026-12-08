@@ -57,10 +57,10 @@ point of the same sequence: the bits change, but the codes stay non-overlapping.
 ## Usage
 
 ```
-python3 lfsr_codes_v2p2.py                                    # asks for settings
-python3 lfsr_codes_v2p2.py --poly 16,14,13,11 --seed 0x0001   # default design
-python3 lfsr_codes_v2p2.py --poly 16,15,13,4 --seed 0xACE1 --out codes_b.txt
-python3 lfsr_codes_v2p2.py --find-polys 16                    # list valid 16-bit polynomials
+python3 lfsr_codes.py                                    # asks for settings
+python3 lfsr_codes.py --poly 16,14,13,11 --seed 0x0001   # default design
+python3 lfsr_codes.py --poly 16,15,13,4 --seed 0xACE1 --out codes_b.txt
+python3 lfsr_codes.py --find-polys 16                    # list valid 16-bit polynomials
 ```
 
 Run with no options, it prompts for each setting; press Enter to keep the default.
@@ -83,6 +83,9 @@ them, 16 non-overlapping codes fit with one XOR2 per code; for the rest the scri
 says so, and `--max-xor 2` makes them work.
 
 ## Outputs
+
+The default run's outputs are included in this repository as a reference:
+`lfsr_codes.txt` and `lfsr_codes_info.txt`.
 
 - **`lfsr_codes.txt`** (or the `--out` name): one line per code, `CODEk <bits>`.
   ```

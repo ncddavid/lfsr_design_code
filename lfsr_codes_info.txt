@@ -1,0 +1,23 @@
+Polynomial : x^16 + x^14 + x^13 + x^11 + 1   (--poly 16,14,13,11)
+LFSR       : 16-bit Galois, period 65535, feedback XORs at D14, D13, D11
+Seed       : 0x0001
+Codes      : 16 x 2000 bits -> lfsr_codes.txt
+Hardware   : 16 DFF + 3 XOR2 (LFSR) + 13 XOR2 (taps)
+
+code    taps            offset
+CODE0   Q15                  0
+CODE1   Q1 ^ Q10          2376
+CODE2   Q5 ^ Q13          6082
+CODE3   Q13               8110
+CODE4   Q4 ^ Q12         10226
+CODE5   Q6 ^ Q10         16209
+CODE6   Q2 ^ Q13         18349
+CODE7   Q12              21489
+CODE8   Q5 ^ Q10         24496
+CODE9   Q2 ^ Q10         32429
+CODE10  Q4 ^ Q13         38517
+CODE11  Q1 ^ Q13         41181
+CODE12  Q7 ^ Q12         44069
+CODE13  Q11 ^ Q13        48809
+CODE14  Q13 ^ Q14        53359
+CODE15  Q9 ^ Q13         56919
