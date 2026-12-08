@@ -96,6 +96,12 @@ The default run's outputs are included in this repository as a reference:
   hardware count, and each code's taps and start position (offset) in the
   m-sequence. The same summary is printed to the screen.
 
+## Slides
+
+[`docs/design_presentation.pdf`](docs/design_presentation.pdf) explains the
+circuit: the gate-level LFSR, the block diagram, the XOR output taps, and a
+transient simulation of the codes.
+
 ## Timing convention
 
 Bit *t* of every code comes from the LFSR state after *t* clock edges, counted
